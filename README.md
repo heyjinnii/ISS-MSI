@@ -47,9 +47,9 @@ train/val/test splits used in the paper are included in [`data/`](data/).
    ```bash
    python tools/prepare_kaust.py --src /path/to/KAUST_h5 --dst datasets/KAUST
    ```
-   This masks the white reference tile of the training/validation scenes
-   (coordinates in `data/kaust_white_ref_coords.txt`) and writes
-   `datasets/KAUST/{masked/train, masked/val, test}`.
+   This masks the white reference tile of the training/validation scenes and writes
+   `datasets/KAUST/{masked/train, masked/val, test}`. The corner coordinates of the white
+   reference tiles (`data/kaust_white_ref_coords.txt`) were annotated by us.
 2. Download the [CAVE multispectral image database](https://www.cs.columbia.edu/CAVE/databases/multispectral/)
    and run
    ```bash
@@ -73,6 +73,12 @@ WACV 2024) and use its official train / validation / test split. The data loader
 
 The 16th sensor channel is not used (15 input channels). Split sizes: 1334 / 166 / 168
 (test: 121 Lab + 47 Field).
+
+Note: the official release provides raw mosaic MS images (`MIS.h5`, 1936 x 2584) and
+spectrometer measurements (`CRI.txt`). The 16-channel cubes and illuminant spectra used in
+the paper were produced from these with the dataset authors' MS processing pipeline, which
+is not part of this repository; a plain 4 x 4 rearrangement of the raw mosaic does not give
+identical cubes.
 
 ## Pretrained models
 

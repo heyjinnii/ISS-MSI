@@ -1,4 +1,4 @@
-# scene<TAB>white-reference corner coordinates (row,col pairs: LB,RB,RT,LT) used to mask the white reference tile
+# scene<TAB>white-reference corner coordinates (row,col pairs: LB,RB,RT,LT), annotated by the authors; used to mask the white reference tile
 2019-08-23_002	184,349,259,347,254,222,185,220
 2019-08-25_001	88,496,135,497,137,454,92,451
 2019-08-25_002	6,510,37,511,38,477,5,477

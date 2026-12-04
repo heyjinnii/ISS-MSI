@@ -1,8 +1,8 @@
 """Prepare the KAUST reflectance dataset for training/testing.
 
 The training and validation scenes contain a white reference tile, which is masked out
-(set to ~0) using the corner coordinates in data/kaust_white_ref_coords.txt. Test scenes are
-used as they are.
+(set to ~0) using corner coordinates annotated by the authors (data/kaust_white_ref_coords.txt).
+Test scenes are used as they are.
 
     python tools/prepare_kaust.py --src /path/to/KAUST/h5_files --dst datasets/KAUST
 
