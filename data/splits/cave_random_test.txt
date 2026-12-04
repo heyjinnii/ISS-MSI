@@ -1,0 +1,288 @@
+balloons_ms	A	B	0.6
+balloons_ms	B	B	0.3
+balloons_ms	E	ISO 7589 Sensitometric Studio Tungsten	0.7
+balloons_ms	FL10	FL3.15	0.6
+balloons_ms	FL3	FL3.15	0.3
+balloons_ms	FL3.14	B	0.3
+balloons_ms	FL3.15	B	0.7
+balloons_ms	ISO 7589 Photographic Daylight	FL3	0.4
+balloons_ms	ISO 7589 Sensitometric Studio Tungsten	ISO 7589 Photographic Daylight	0.4
+beads_ms	A	ISO 7589 Photographic Daylight	0.3
+beads_ms	B	ISO 7589 Photographic Daylight	0.3
+beads_ms	E	E	0.6
+beads_ms	FL10	A	0.3
+beads_ms	FL3	ISO 7589 Photographic Daylight	0.4
+beads_ms	FL3.14	FL3	0.3
+beads_ms	FL3.15	ISO 7589 Sensitometric Studio Tungsten	0.7
+beads_ms	ISO 7589 Photographic Daylight	FL3.15	0.4
+beads_ms	ISO 7589 Sensitometric Studio Tungsten	FL3.15	0.4
+cd_ms	A	FL10	0.3
+cd_ms	B	FL10	0.3
+cd_ms	E	B	0.3
+cd_ms	FL10	FL3.14	0.6
+cd_ms	FL3	FL3.15	0.5
+cd_ms	FL3.14	ISO 7589 Photographic Daylight	0.4
+cd_ms	FL3.15	E	0.7
+cd_ms	ISO 7589 Photographic Daylight	B	0.7
+cd_ms	ISO 7589 Sensitometric Studio Tungsten	B	0.6
+chart_and_stuffed_toy_ms	A	FL3.14	0.6
+chart_and_stuffed_toy_ms	B	B	0.7
+chart_and_stuffed_toy_ms	E	FL10	0.6
+chart_and_stuffed_toy_ms	FL10	FL3.15	0.7
+chart_and_stuffed_toy_ms	FL3	FL3	0.4
+chart_and_stuffed_toy_ms	FL3.14	B	0.4
+chart_and_stuffed_toy_ms	FL3.15	E	0.3
+chart_and_stuffed_toy_ms	ISO 7589 Photographic Daylight	B	0.4
+chart_and_stuffed_toy_ms	ISO 7589 Sensitometric Studio Tungsten	FL10	0.4
+clay_ms	A	ISO 7589 Sensitometric Studio Tungsten	0.3
+clay_ms	B	ISO 7589 Sensitometric Studio Tungsten	0.4
+clay_ms	E	A	0.7
+clay_ms	FL10	FL10	0.5
+clay_ms	FL3	A	0.6
+clay_ms	FL3.14	ISO 7589 Sensitometric Studio Tungsten	0.7
+clay_ms	FL3.15	FL3.14	0.7
+clay_ms	ISO 7589 Photographic Daylight	FL10	0.7
+clay_ms	ISO 7589 Sensitometric Studio Tungsten	FL3	0.4
+cloth_ms	A	ISO 7589 Photographic Daylight	0.7
+cloth_ms	B	ISO 7589 Sensitometric Studio Tungsten	0.5
+cloth_ms	E	ISO 7589 Photographic Daylight	0.6
+cloth_ms	FL10	ISO 7589 Photographic Daylight	0.5
+cloth_ms	FL3	A	0.4
+cloth_ms	FL3.14	ISO 7589 Photographic Daylight	0.3
+cloth_ms	FL3.15	ISO 7589 Sensitometric Studio Tungsten	0.7
+cloth_ms	ISO 7589 Photographic Daylight	B	0.4
+cloth_ms	ISO 7589 Sensitometric Studio Tungsten	FL10	0.5
+egyptian_statue_ms	A	ISO 7589 Photographic Daylight	0.7
+egyptian_statue_ms	B	E	0.6
+egyptian_statue_ms	E	ISO 7589 Photographic Daylight	0.6
+egyptian_statue_ms	FL10	FL3	0.4
+egyptian_statue_ms	FL3	ISO 7589 Sensitometric Studio Tungsten	0.7
+egyptian_statue_ms	FL3.14	B	0.7
+egyptian_statue_ms	FL3.15	FL3.14	0.6
+egyptian_statue_ms	ISO 7589 Photographic Daylight	B	0.6
+egyptian_statue_ms	ISO 7589 Sensitometric Studio Tungsten	FL3.14	0.7
+face_ms	A	B	0.7
+face_ms	B	FL3.15	0.6
+face_ms	E	A	0.7
+face_ms	FL10	FL10	0.4
+face_ms	FL3	FL3.15	0.7
+face_ms	FL3.14	FL10	0.5
+face_ms	FL3.15	FL10	0.6
+face_ms	ISO 7589 Photographic Daylight	ISO 7589 Photographic Daylight	0.5
+face_ms	ISO 7589 Sensitometric Studio Tungsten	FL10	0.5
+fake_and_real_beers_ms	A	ISO 7589 Photographic Daylight	0.4
+fake_and_real_beers_ms	B	ISO 7589 Photographic Daylight	0.4
+fake_and_real_beers_ms	E	ISO 7589 Sensitometric Studio Tungsten	0.7
+fake_and_real_beers_ms	FL10	B	0.6
+fake_and_real_beers_ms	FL3	FL3	0.3
+fake_and_real_beers_ms	FL3.14	ISO 7589 Photographic Daylight	0.4
+fake_and_real_beers_ms	FL3.15	ISO 7589 Sensitometric Studio Tungsten	0.4
+fake_and_real_beers_ms	ISO 7589 Photographic Daylight	FL3.15	0.3
+fake_and_real_beers_ms	ISO 7589 Sensitometric Studio Tungsten	A	0.3
+fake_and_real_food_ms	A	FL3.15	0.3
+fake_and_real_food_ms	B	A	0.4
+fake_and_real_food_ms	E	ISO 7589 Photographic Daylight	0.4
+fake_and_real_food_ms	FL10	B	0.6
+fake_and_real_food_ms	FL3	FL3.14	0.5
+fake_and_real_food_ms	FL3.14	FL3.14	0.3
+fake_and_real_food_ms	FL3.15	B	0.4
+fake_and_real_food_ms	ISO 7589 Photographic Daylight	E	0.7
+fake_and_real_food_ms	ISO 7589 Sensitometric Studio Tungsten	ISO 7589 Photographic Daylight	0.4
+fake_and_real_lemon_slices_ms	A	E	0.3
+fake_and_real_lemon_slices_ms	B	FL3.15	0.4
+fake_and_real_lemon_slices_ms	E	FL3	0.5
+fake_and_real_lemon_slices_ms	FL10	A	0.4
+fake_and_real_lemon_slices_ms	FL3	FL3.15	0.3
+fake_and_real_lemon_slices_ms	FL3.14	E	0.7
+fake_and_real_lemon_slices_ms	FL3.15	ISO 7589 Sensitometric Studio Tungsten	0.5
+fake_and_real_lemon_slices_ms	ISO 7589 Photographic Daylight	A	0.5
+fake_and_real_lemon_slices_ms	ISO 7589 Sensitometric Studio Tungsten	FL3.15	0.4
+fake_and_real_lemons_ms	A	FL3.14	0.6
+fake_and_real_lemons_ms	B	B	0.6
+fake_and_real_lemons_ms	E	FL3	0.3
+fake_and_real_lemons_ms	FL10	E	0.6
+fake_and_real_lemons_ms	FL3	ISO 7589 Sensitometric Studio Tungsten	0.6
+fake_and_real_lemons_ms	FL3.14	E	0.4
+fake_and_real_lemons_ms	FL3.15	ISO 7589 Sensitometric Studio Tungsten	0.3
+fake_and_real_lemons_ms	ISO 7589 Photographic Daylight	FL10	0.4
+fake_and_real_lemons_ms	ISO 7589 Sensitometric Studio Tungsten	E	0.7
+fake_and_real_peppers_ms	A	ISO 7589 Photographic Daylight	0.3
+fake_and_real_peppers_ms	B	E	0.7
+fake_and_real_peppers_ms	E	ISO 7589 Photographic Daylight	0.7
+fake_and_real_peppers_ms	FL10	E	0.6
+fake_and_real_peppers_ms	FL3	FL3	0.5
+fake_and_real_peppers_ms	FL3.14	ISO 7589 Photographic Daylight	0.5
+fake_and_real_peppers_ms	FL3.15	FL3.14	0.5
+fake_and_real_peppers_ms	ISO 7589 Photographic Daylight	FL3.15	0.5
+fake_and_real_peppers_ms	ISO 7589 Sensitometric Studio Tungsten	FL3.14	0.6
+fake_and_real_strawberries_ms	A	FL3	0.3
+fake_and_real_strawberries_ms	B	FL10	0.7
+fake_and_real_strawberries_ms	E	FL3.15	0.3
+fake_and_real_strawberries_ms	FL10	FL10	0.6
+fake_and_real_strawberries_ms	FL3	E	0.7
+fake_and_real_strawberries_ms	FL3.14	ISO 7589 Photographic Daylight	0.4
+fake_and_real_strawberries_ms	FL3.15	A	0.4
+fake_and_real_strawberries_ms	ISO 7589 Photographic Daylight	FL3	0.6
+fake_and_real_strawberries_ms	ISO 7589 Sensitometric Studio Tungsten	B	0.7
+fake_and_real_sushi_ms	A	ISO 7589 Sensitometric Studio Tungsten	0.3
+fake_and_real_sushi_ms	B	B	0.7
+fake_and_real_sushi_ms	E	FL10	0.3
+fake_and_real_sushi_ms	FL10	FL3	0.6
+fake_and_real_sushi_ms	FL3	B	0.3
+fake_and_real_sushi_ms	FL3.14	FL3.15	0.4
+fake_and_real_sushi_ms	FL3.15	ISO 7589 Photographic Daylight	0.3
+fake_and_real_sushi_ms	ISO 7589 Photographic Daylight	FL3	0.3
+fake_and_real_sushi_ms	ISO 7589 Sensitometric Studio Tungsten	A	0.7
+fake_and_real_tomatoes_ms	A	A	0.6
+fake_and_real_tomatoes_ms	B	ISO 7589 Photographic Daylight	0.4
+fake_and_real_tomatoes_ms	E	A	0.4
+fake_and_real_tomatoes_ms	FL10	ISO 7589 Sensitometric Studio Tungsten	0.7
+fake_and_real_tomatoes_ms	FL3	ISO 7589 Sensitometric Studio Tungsten	0.5
+fake_and_real_tomatoes_ms	FL3.14	E	0.4
+fake_and_real_tomatoes_ms	FL3.15	A	0.3
+fake_and_real_tomatoes_ms	ISO 7589 Photographic Daylight	FL3.14	0.7
+fake_and_real_tomatoes_ms	ISO 7589 Sensitometric Studio Tungsten	ISO 7589 Photographic Daylight	0.5
+feathers_ms	A	FL3.14	0.7
+feathers_ms	B	FL3	0.6
+feathers_ms	E	ISO 7589 Sensitometric Studio Tungsten	0.6
+feathers_ms	FL10	ISO 7589 Sensitometric Studio Tungsten	0.4
+feathers_ms	FL3	A	0.7
+feathers_ms	FL3.14	FL3	0.4
+feathers_ms	FL3.15	FL10	0.4
+feathers_ms	ISO 7589 Photographic Daylight	FL3	0.5
+feathers_ms	ISO 7589 Sensitometric Studio Tungsten	A	0.7
+flowers_ms	A	ISO 7589 Sensitometric Studio Tungsten	0.6
+flowers_ms	B	A	0.4
+flowers_ms	E	ISO 7589 Photographic Daylight	0.3
+flowers_ms	FL10	E	0.4
+flowers_ms	FL3	A	0.4
+flowers_ms	FL3.14	ISO 7589 Photographic Daylight	0.4
+flowers_ms	FL3.15	FL3.15	0.5
+flowers_ms	ISO 7589 Photographic Daylight	A	0.6
+flowers_ms	ISO 7589 Sensitometric Studio Tungsten	FL3.14	0.7
+glass_tiles_ms	A	ISO 7589 Sensitometric Studio Tungsten	0.5
+glass_tiles_ms	B	ISO 7589 Sensitometric Studio Tungsten	0.5
+glass_tiles_ms	E	A	0.3
+glass_tiles_ms	FL10	FL10	0.5
+glass_tiles_ms	FL3	FL3	0.3
+glass_tiles_ms	FL3.14	E	0.4
+glass_tiles_ms	FL3.15	E	0.5
+glass_tiles_ms	ISO 7589 Photographic Daylight	ISO 7589 Photographic Daylight	0.4
+glass_tiles_ms	ISO 7589 Sensitometric Studio Tungsten	FL3	0.6
+hairs_ms	A	E	0.7
+hairs_ms	B	B	0.4
+hairs_ms	E	FL3.14	0.4
+hairs_ms	FL10	FL10	0.7
+hairs_ms	FL3	ISO 7589 Photographic Daylight	0.7
+hairs_ms	FL3.14	FL3	0.4
+hairs_ms	FL3.15	A	0.7
+hairs_ms	ISO 7589 Photographic Daylight	ISO 7589 Sensitometric Studio Tungsten	0.3
+hairs_ms	ISO 7589 Sensitometric Studio Tungsten	FL3.14	0.3
+jelly_beans_ms	A	FL3.15	0.6
+jelly_beans_ms	B	FL3.14	0.4
+jelly_beans_ms	E	FL3	0.5
+jelly_beans_ms	FL10	FL3	0.7
+jelly_beans_ms	FL3	FL10	0.3
+jelly_beans_ms	FL3.14	FL3	0.4
+jelly_beans_ms	FL3.15	FL10	0.3
+jelly_beans_ms	ISO 7589 Photographic Daylight	E	0.7
+jelly_beans_ms	ISO 7589 Sensitometric Studio Tungsten	ISO 7589 Photographic Daylight	0.6
+oil_painting_ms	A	E	0.4
+oil_painting_ms	B	A	0.3
+oil_painting_ms	E	FL3	0.6
+oil_painting_ms	FL10	FL10	0.5
+oil_painting_ms	FL3	ISO 7589 Sensitometric Studio Tungsten	0.7
+oil_painting_ms	FL3.14	E	0.3
+oil_painting_ms	FL3.15	FL3.14	0.3
+oil_painting_ms	ISO 7589 Photographic Daylight	FL3	0.4
+oil_painting_ms	ISO 7589 Sensitometric Studio Tungsten	A	0.3
+paints_ms	A	ISO 7589 Photographic Daylight	0.7
+paints_ms	B	FL3.14	0.6
+paints_ms	E	B	0.5
+paints_ms	FL10	A	0.3
+paints_ms	FL3	ISO 7589 Photographic Daylight	0.7
+paints_ms	FL3.14	FL10	0.6
+paints_ms	FL3.15	E	0.4
+paints_ms	ISO 7589 Photographic Daylight	FL3	0.7
+paints_ms	ISO 7589 Sensitometric Studio Tungsten	FL10	0.5
+photo_and_face_ms	A	FL10	0.3
+photo_and_face_ms	B	FL10	0.5
+photo_and_face_ms	E	A	0.7
+photo_and_face_ms	FL10	FL3.15	0.7
+photo_and_face_ms	FL3	B	0.7
+photo_and_face_ms	FL3.14	A	0.3
+photo_and_face_ms	FL3.15	A	0.5
+photo_and_face_ms	ISO 7589 Photographic Daylight	E	0.6
+photo_and_face_ms	ISO 7589 Sensitometric Studio Tungsten	E	0.5
+pompoms_ms	A	E	0.5
+pompoms_ms	B	ISO 7589 Sensitometric Studio Tungsten	0.3
+pompoms_ms	E	A	0.7
+pompoms_ms	FL10	FL10	0.5
+pompoms_ms	FL3	FL10	0.7
+pompoms_ms	FL3.14	E	0.4
+pompoms_ms	FL3.15	FL3.14	0.6
+pompoms_ms	ISO 7589 Photographic Daylight	FL3.14	0.3
+pompoms_ms	ISO 7589 Sensitometric Studio Tungsten	B	0.4
+real_and_fake_apples_ms	A	ISO 7589 Photographic Daylight	0.7
+real_and_fake_apples_ms	B	FL3.15	0.3
+real_and_fake_apples_ms	E	FL10	0.5
+real_and_fake_apples_ms	FL10	FL3	0.6
+real_and_fake_apples_ms	FL3	ISO 7589 Photographic Daylight	0.7
+real_and_fake_apples_ms	FL3.14	ISO 7589 Photographic Daylight	0.3
+real_and_fake_apples_ms	FL3.15	FL3.14	0.3
+real_and_fake_apples_ms	ISO 7589 Photographic Daylight	FL3.15	0.6
+real_and_fake_apples_ms	ISO 7589 Sensitometric Studio Tungsten	ISO 7589 Photographic Daylight	0.7
+real_and_fake_peppers_ms	A	FL3.15	0.6
+real_and_fake_peppers_ms	B	FL10	0.4
+real_and_fake_peppers_ms	E	FL3.14	0.7
+real_and_fake_peppers_ms	FL10	FL3	0.6
+real_and_fake_peppers_ms	FL3	FL3.14	0.5
+real_and_fake_peppers_ms	FL3.14	FL3.15	0.7
+real_and_fake_peppers_ms	FL3.15	ISO 7589 Photographic Daylight	0.4
+real_and_fake_peppers_ms	ISO 7589 Photographic Daylight	E	0.4
+real_and_fake_peppers_ms	ISO 7589 Sensitometric Studio Tungsten	FL3	0.6
+sponges_ms	A	ISO 7589 Sensitometric Studio Tungsten	0.4
+sponges_ms	B	FL3.15	0.4
+sponges_ms	E	ISO 7589 Sensitometric Studio Tungsten	0.5
+sponges_ms	FL10	FL3.14	0.5
+sponges_ms	FL3	FL3.14	0.4
+sponges_ms	FL3.14	FL3	0.6
+sponges_ms	FL3.15	FL3.15	0.4
+sponges_ms	ISO 7589 Photographic Daylight	FL3.14	0.7
+sponges_ms	ISO 7589 Sensitometric Studio Tungsten	FL10	0.4
+stuffed_toys_ms	A	ISO 7589 Photographic Daylight	0.7
+stuffed_toys_ms	B	A	0.7
+stuffed_toys_ms	E	FL10	0.3
+stuffed_toys_ms	FL10	FL3	0.7
+stuffed_toys_ms	FL3	E	0.6
+stuffed_toys_ms	FL3.14	FL10	0.5
+stuffed_toys_ms	FL3.15	ISO 7589 Photographic Daylight	0.7
+stuffed_toys_ms	ISO 7589 Photographic Daylight	B	0.7
+stuffed_toys_ms	ISO 7589 Sensitometric Studio Tungsten	A	0.7
+superballs_ms	A	B	0.3
+superballs_ms	B	FL3.14	0.3
+superballs_ms	E	FL10	0.7
+superballs_ms	FL10	FL10	0.6
+superballs_ms	FL3	A	0.6
+superballs_ms	FL3.14	FL10	0.4
+superballs_ms	FL3.15	FL3.14	0.4
+superballs_ms	ISO 7589 Photographic Daylight	FL10	0.7
+superballs_ms	ISO 7589 Sensitometric Studio Tungsten	FL3	0.3
+thread_spools_ms	A	E	0.4
+thread_spools_ms	B	FL3.15	0.3
+thread_spools_ms	E	A	0.5
+thread_spools_ms	FL10	ISO 7589 Photographic Daylight	0.3
+thread_spools_ms	FL3	A	0.5
+thread_spools_ms	FL3.14	ISO 7589 Sensitometric Studio Tungsten	0.3
+thread_spools_ms	FL3.15	ISO 7589 Photographic Daylight	0.4
+thread_spools_ms	ISO 7589 Photographic Daylight	ISO 7589 Photographic Daylight	0.6
+thread_spools_ms	ISO 7589 Sensitometric Studio Tungsten	ISO 7589 Sensitometric Studio Tungsten	0.4
+watercolors_ms	A	FL3.15	0.7
+watercolors_ms	B	B	0.4
+watercolors_ms	E	ISO 7589 Photographic Daylight	0.4
+watercolors_ms	FL10	B	0.4
+watercolors_ms	FL3	FL3.15	0.3
+watercolors_ms	FL3.14	FL3.14	0.4
+watercolors_ms	FL3.15	ISO 7589 Photographic Daylight	0.6
+watercolors_ms	ISO 7589 Photographic Daylight	E	0.5
+watercolors_ms	ISO 7589 Sensitometric Studio Tungsten	FL3	0.7

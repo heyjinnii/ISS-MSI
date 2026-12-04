@@ -1,0 +1,352 @@
+balloons_ms	A
+balloons_ms	B
+balloons_ms	E
+balloons_ms	FL10
+balloons_ms	FL2
+balloons_ms	FL3
+balloons_ms	FL3.14
+balloons_ms	FL3.15
+balloons_ms	FL3.9
+balloons_ms	ISO 7589 Photographic Daylight
+balloons_ms	ISO 7589 Sensitometric Studio Tungsten
+beads_ms	A
+beads_ms	B
+beads_ms	E
+beads_ms	FL10
+beads_ms	FL2
+beads_ms	FL3
+beads_ms	FL3.14
+beads_ms	FL3.15
+beads_ms	FL3.9
+beads_ms	ISO 7589 Photographic Daylight
+beads_ms	ISO 7589 Sensitometric Studio Tungsten
+cd_ms	A
+cd_ms	B
+cd_ms	E
+cd_ms	FL10
+cd_ms	FL2
+cd_ms	FL3
+cd_ms	FL3.14
+cd_ms	FL3.15
+cd_ms	FL3.9
+cd_ms	ISO 7589 Photographic Daylight
+cd_ms	ISO 7589 Sensitometric Studio Tungsten
+chart_and_stuffed_toy_ms	A
+chart_and_stuffed_toy_ms	B
+chart_and_stuffed_toy_ms	E
+chart_and_stuffed_toy_ms	FL10
+chart_and_stuffed_toy_ms	FL2
+chart_and_stuffed_toy_ms	FL3
+chart_and_stuffed_toy_ms	FL3.14
+chart_and_stuffed_toy_ms	FL3.15
+chart_and_stuffed_toy_ms	FL3.9
+chart_and_stuffed_toy_ms	ISO 7589 Photographic Daylight
+chart_and_stuffed_toy_ms	ISO 7589 Sensitometric Studio Tungsten
+clay_ms	A
+clay_ms	B
+clay_ms	E
+clay_ms	FL10
+clay_ms	FL2
+clay_ms	FL3
+clay_ms	FL3.14
+clay_ms	FL3.15
+clay_ms	FL3.9
+clay_ms	ISO 7589 Photographic Daylight
+clay_ms	ISO 7589 Sensitometric Studio Tungsten
+cloth_ms	A
+cloth_ms	B
+cloth_ms	E
+cloth_ms	FL10
+cloth_ms	FL2
+cloth_ms	FL3
+cloth_ms	FL3.14
+cloth_ms	FL3.15
+cloth_ms	FL3.9
+cloth_ms	ISO 7589 Photographic Daylight
+cloth_ms	ISO 7589 Sensitometric Studio Tungsten
+egyptian_statue_ms	A
+egyptian_statue_ms	B
+egyptian_statue_ms	E
+egyptian_statue_ms	FL10
+egyptian_statue_ms	FL2
+egyptian_statue_ms	FL3
+egyptian_statue_ms	FL3.14
+egyptian_statue_ms	FL3.15
+egyptian_statue_ms	FL3.9
+egyptian_statue_ms	ISO 7589 Photographic Daylight
+egyptian_statue_ms	ISO 7589 Sensitometric Studio Tungsten
+face_ms	A
+face_ms	B
+face_ms	E
+face_ms	FL10
+face_ms	FL2
+face_ms	FL3
+face_ms	FL3.14
+face_ms	FL3.15
+face_ms	FL3.9
+face_ms	ISO 7589 Photographic Daylight
+face_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_beers_ms	A
+fake_and_real_beers_ms	B
+fake_and_real_beers_ms	E
+fake_and_real_beers_ms	FL10
+fake_and_real_beers_ms	FL2
+fake_and_real_beers_ms	FL3
+fake_and_real_beers_ms	FL3.14
+fake_and_real_beers_ms	FL3.15
+fake_and_real_beers_ms	FL3.9
+fake_and_real_beers_ms	ISO 7589 Photographic Daylight
+fake_and_real_beers_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_food_ms	A
+fake_and_real_food_ms	B
+fake_and_real_food_ms	E
+fake_and_real_food_ms	FL10
+fake_and_real_food_ms	FL2
+fake_and_real_food_ms	FL3
+fake_and_real_food_ms	FL3.14
+fake_and_real_food_ms	FL3.15
+fake_and_real_food_ms	FL3.9
+fake_and_real_food_ms	ISO 7589 Photographic Daylight
+fake_and_real_food_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_lemon_slices_ms	A
+fake_and_real_lemon_slices_ms	B
+fake_and_real_lemon_slices_ms	E
+fake_and_real_lemon_slices_ms	FL10
+fake_and_real_lemon_slices_ms	FL2
+fake_and_real_lemon_slices_ms	FL3
+fake_and_real_lemon_slices_ms	FL3.14
+fake_and_real_lemon_slices_ms	FL3.15
+fake_and_real_lemon_slices_ms	FL3.9
+fake_and_real_lemon_slices_ms	ISO 7589 Photographic Daylight
+fake_and_real_lemon_slices_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_lemons_ms	A
+fake_and_real_lemons_ms	B
+fake_and_real_lemons_ms	E
+fake_and_real_lemons_ms	FL10
+fake_and_real_lemons_ms	FL2
+fake_and_real_lemons_ms	FL3
+fake_and_real_lemons_ms	FL3.14
+fake_and_real_lemons_ms	FL3.15
+fake_and_real_lemons_ms	FL3.9
+fake_and_real_lemons_ms	ISO 7589 Photographic Daylight
+fake_and_real_lemons_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_peppers_ms	A
+fake_and_real_peppers_ms	B
+fake_and_real_peppers_ms	E
+fake_and_real_peppers_ms	FL10
+fake_and_real_peppers_ms	FL2
+fake_and_real_peppers_ms	FL3
+fake_and_real_peppers_ms	FL3.14
+fake_and_real_peppers_ms	FL3.15
+fake_and_real_peppers_ms	FL3.9
+fake_and_real_peppers_ms	ISO 7589 Photographic Daylight
+fake_and_real_peppers_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_strawberries_ms	A
+fake_and_real_strawberries_ms	B
+fake_and_real_strawberries_ms	E
+fake_and_real_strawberries_ms	FL10
+fake_and_real_strawberries_ms	FL2
+fake_and_real_strawberries_ms	FL3
+fake_and_real_strawberries_ms	FL3.14
+fake_and_real_strawberries_ms	FL3.15
+fake_and_real_strawberries_ms	FL3.9
+fake_and_real_strawberries_ms	ISO 7589 Photographic Daylight
+fake_and_real_strawberries_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_sushi_ms	A
+fake_and_real_sushi_ms	B
+fake_and_real_sushi_ms	E
+fake_and_real_sushi_ms	FL10
+fake_and_real_sushi_ms	FL2
+fake_and_real_sushi_ms	FL3
+fake_and_real_sushi_ms	FL3.14
+fake_and_real_sushi_ms	FL3.15
+fake_and_real_sushi_ms	FL3.9
+fake_and_real_sushi_ms	ISO 7589 Photographic Daylight
+fake_and_real_sushi_ms	ISO 7589 Sensitometric Studio Tungsten
+fake_and_real_tomatoes_ms	A
+fake_and_real_tomatoes_ms	B
+fake_and_real_tomatoes_ms	E
+fake_and_real_tomatoes_ms	FL10
+fake_and_real_tomatoes_ms	FL2
+fake_and_real_tomatoes_ms	FL3
+fake_and_real_tomatoes_ms	FL3.14
+fake_and_real_tomatoes_ms	FL3.15
+fake_and_real_tomatoes_ms	FL3.9
+fake_and_real_tomatoes_ms	ISO 7589 Photographic Daylight
+fake_and_real_tomatoes_ms	ISO 7589 Sensitometric Studio Tungsten
+feathers_ms	A
+feathers_ms	B
+feathers_ms	E
+feathers_ms	FL10
+feathers_ms	FL2
+feathers_ms	FL3
+feathers_ms	FL3.14
+feathers_ms	FL3.15
+feathers_ms	FL3.9
+feathers_ms	ISO 7589 Photographic Daylight
+feathers_ms	ISO 7589 Sensitometric Studio Tungsten
+flowers_ms	A
+flowers_ms	B
+flowers_ms	E
+flowers_ms	FL10
+flowers_ms	FL2
+flowers_ms	FL3
+flowers_ms	FL3.14
+flowers_ms	FL3.15
+flowers_ms	FL3.9
+flowers_ms	ISO 7589 Photographic Daylight
+flowers_ms	ISO 7589 Sensitometric Studio Tungsten
+glass_tiles_ms	A
+glass_tiles_ms	B
+glass_tiles_ms	E
+glass_tiles_ms	FL10
+glass_tiles_ms	FL2
+glass_tiles_ms	FL3
+glass_tiles_ms	FL3.14
+glass_tiles_ms	FL3.15
+glass_tiles_ms	FL3.9
+glass_tiles_ms	ISO 7589 Photographic Daylight
+glass_tiles_ms	ISO 7589 Sensitometric Studio Tungsten
+hairs_ms	A
+hairs_ms	B
+hairs_ms	E
+hairs_ms	FL10
+hairs_ms	FL2
+hairs_ms	FL3
+hairs_ms	FL3.14
+hairs_ms	FL3.15
+hairs_ms	FL3.9
+hairs_ms	ISO 7589 Photographic Daylight
+hairs_ms	ISO 7589 Sensitometric Studio Tungsten
+jelly_beans_ms	A
+jelly_beans_ms	B
+jelly_beans_ms	E
+jelly_beans_ms	FL10
+jelly_beans_ms	FL2
+jelly_beans_ms	FL3
+jelly_beans_ms	FL3.14
+jelly_beans_ms	FL3.15
+jelly_beans_ms	FL3.9
+jelly_beans_ms	ISO 7589 Photographic Daylight
+jelly_beans_ms	ISO 7589 Sensitometric Studio Tungsten
+oil_painting_ms	A
+oil_painting_ms	B
+oil_painting_ms	E
+oil_painting_ms	FL10
+oil_painting_ms	FL2
+oil_painting_ms	FL3
+oil_painting_ms	FL3.14
+oil_painting_ms	FL3.15
+oil_painting_ms	FL3.9
+oil_painting_ms	ISO 7589 Photographic Daylight
+oil_painting_ms	ISO 7589 Sensitometric Studio Tungsten
+paints_ms	A
+paints_ms	B
+paints_ms	E
+paints_ms	FL10
+paints_ms	FL2
+paints_ms	FL3
+paints_ms	FL3.14
+paints_ms	FL3.15
+paints_ms	FL3.9
+paints_ms	ISO 7589 Photographic Daylight
+paints_ms	ISO 7589 Sensitometric Studio Tungsten
+photo_and_face_ms	A
+photo_and_face_ms	B
+photo_and_face_ms	E
+photo_and_face_ms	FL10
+photo_and_face_ms	FL2
+photo_and_face_ms	FL3
+photo_and_face_ms	FL3.14
+photo_and_face_ms	FL3.15
+photo_and_face_ms	FL3.9
+photo_and_face_ms	ISO 7589 Photographic Daylight
+photo_and_face_ms	ISO 7589 Sensitometric Studio Tungsten
+pompoms_ms	A
+pompoms_ms	B
+pompoms_ms	E
+pompoms_ms	FL10
+pompoms_ms	FL2
+pompoms_ms	FL3
+pompoms_ms	FL3.14
+pompoms_ms	FL3.15
+pompoms_ms	FL3.9
+pompoms_ms	ISO 7589 Photographic Daylight
+pompoms_ms	ISO 7589 Sensitometric Studio Tungsten
+real_and_fake_apples_ms	A
+real_and_fake_apples_ms	B
+real_and_fake_apples_ms	E
+real_and_fake_apples_ms	FL10
+real_and_fake_apples_ms	FL2
+real_and_fake_apples_ms	FL3
+real_and_fake_apples_ms	FL3.14
+real_and_fake_apples_ms	FL3.15
+real_and_fake_apples_ms	FL3.9
+real_and_fake_apples_ms	ISO 7589 Photographic Daylight
+real_and_fake_apples_ms	ISO 7589 Sensitometric Studio Tungsten
+real_and_fake_peppers_ms	A
+real_and_fake_peppers_ms	B
+real_and_fake_peppers_ms	E
+real_and_fake_peppers_ms	FL10
+real_and_fake_peppers_ms	FL2
+real_and_fake_peppers_ms	FL3
+real_and_fake_peppers_ms	FL3.14
+real_and_fake_peppers_ms	FL3.15
+real_and_fake_peppers_ms	FL3.9
+real_and_fake_peppers_ms	ISO 7589 Photographic Daylight
+real_and_fake_peppers_ms	ISO 7589 Sensitometric Studio Tungsten
+sponges_ms	A
+sponges_ms	B
+sponges_ms	E
+sponges_ms	FL10
+sponges_ms	FL2
+sponges_ms	FL3
+sponges_ms	FL3.14
+sponges_ms	FL3.15
+sponges_ms	FL3.9
+sponges_ms	ISO 7589 Photographic Daylight
+sponges_ms	ISO 7589 Sensitometric Studio Tungsten
+stuffed_toys_ms	A
+stuffed_toys_ms	B
+stuffed_toys_ms	E
+stuffed_toys_ms	FL10
+stuffed_toys_ms	FL2
+stuffed_toys_ms	FL3
+stuffed_toys_ms	FL3.14
+stuffed_toys_ms	FL3.15
+stuffed_toys_ms	FL3.9
+stuffed_toys_ms	ISO 7589 Photographic Daylight
+stuffed_toys_ms	ISO 7589 Sensitometric Studio Tungsten
+superballs_ms	A
+superballs_ms	B
+superballs_ms	E
+superballs_ms	FL10
+superballs_ms	FL2
+superballs_ms	FL3
+superballs_ms	FL3.14
+superballs_ms	FL3.15
+superballs_ms	FL3.9
+superballs_ms	ISO 7589 Photographic Daylight
+superballs_ms	ISO 7589 Sensitometric Studio Tungsten
+thread_spools_ms	A
+thread_spools_ms	B
+thread_spools_ms	E
+thread_spools_ms	FL10
+thread_spools_ms	FL2
+thread_spools_ms	FL3
+thread_spools_ms	FL3.14
+thread_spools_ms	FL3.15
+thread_spools_ms	FL3.9
+thread_spools_ms	ISO 7589 Photographic Daylight
+thread_spools_ms	ISO 7589 Sensitometric Studio Tungsten
+watercolors_ms	A
+watercolors_ms	B
+watercolors_ms	E
+watercolors_ms	FL10
+watercolors_ms	FL2
+watercolors_ms	FL3
+watercolors_ms	FL3.14
+watercolors_ms	FL3.15
+watercolors_ms	FL3.9
+watercolors_ms	ISO 7589 Photographic Daylight
+watercolors_ms	ISO 7589 Sensitometric Studio Tungsten
