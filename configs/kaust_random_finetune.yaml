@@ -1,0 +1,34 @@
+# Random mixed illuminants (Sec. S4): fine-tune the KAUST model on 0.5/0.5 mixtures of two
+# training illuminants; test on mixtures with proportions 0.3-0.7.
+# Released checkpoint: iss_kaust_random.pth
+seed: 0
+model:
+  name: iss
+  in_channels: 31
+  illum_bands: 31
+  n_endmembers: 5
+  num_iters: 6
+  gmm_slots: 50
+data:
+  dataset: kaust_random
+  kaust_root: datasets/KAUST
+  cave_ref: datasets/CAVE/cave_ref.h5
+  splits: data/splits
+  illuminants: data/illuminants
+train:
+  init_checkpoint: checkpoints/iss_kaust.pth   # weights (incl. GMM) of the KAUST model
+  epochs: 300
+  batch_size: 50
+  num_workers: 8
+  grad_accum: 1
+  clip_grad_norm: 1.0
+  save_every: 5
+  scheduler:
+    cycle_steps: 300
+    warmup_steps: 20
+    max_lr: 5.0e-4
+    min_lr: 1.0e-6
+    gamma: 0.3
+loss:
+  ae: 1.0
+  recon: 0.5

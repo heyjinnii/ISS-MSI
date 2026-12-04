@@ -1,0 +1,35 @@
+# Reflectance-oriented variant used ONLY for the reflectance visualisation of Fig. 6.
+# U-Net style reflectance decoder with SFE skip connections, reconstruction-weighted loss.
+# Not the model of Tab. 1 (mean AE: KAUST 6.78 / CAVE 9.82).
+# Released checkpoint: iss_recon_fig6.pth
+seed: 0
+model:
+  name: iss_recon
+  in_channels: 31
+  illum_bands: 31
+  n_endmembers: 5
+  num_iters: 6
+  gmm_slots: 50
+  gmm_params: outputs/gmm/gmm_params_kaust_K5.pkl
+data:
+  dataset: kaust
+  kaust_root: datasets/KAUST
+  cave_ref: datasets/CAVE/cave_ref.h5
+  splits: data/splits
+  illuminants: data/illuminants
+train:
+  epochs: 1500
+  batch_size: 50
+  num_workers: 8
+  grad_accum: 1
+  clip_grad_norm: 1.0
+  save_every: 5
+  scheduler:
+    cycle_steps: 500
+    warmup_steps: 20
+    max_lr: 5.0e-4
+    min_lr: 1.0e-6
+    gamma: 0.3
+loss:
+  ae: 0.2
+  recon: 1.0

@@ -1,0 +1,31 @@
+# ISS on BeyondRGB (Tab. 2). 16-channel sensor, the 16th channel is not used (15 inputs);
+# illuminant predicted at 36 bands (380-730 nm, 10 nm).
+# Released checkpoint: iss_beyondrgb.pth
+seed: 0
+model:
+  name: iss
+  in_channels: 15
+  illum_bands: 36
+  n_endmembers: 5
+  num_iters: 6
+  gmm_slots: 50
+  gmm_params: outputs/gmm/gmm_params_beyondrgb_K5.pkl
+data:
+  dataset: beyondrgb
+  beyondrgb_root: datasets/BeyondRGB   # beyondRGB_{train,val,test}_{image,illum}.hdf5
+train:
+  epochs: 1500
+  batch_size: 50
+  num_workers: 8
+  grad_accum: 4            # effective batch size 200
+  clip_grad_norm: 1.0
+  save_every: 5
+  scheduler:
+    cycle_steps: 500
+    warmup_steps: 20
+    max_lr: 1.0e-3
+    min_lr: 5.0e-6
+    gamma: 0.3
+loss:
+  ae: 1.0
+  recon: 0.5
