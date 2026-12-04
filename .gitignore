@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# data, checkpoints and run outputs are never committed
+datasets/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.pkl
+
+# papers
+*.pdf

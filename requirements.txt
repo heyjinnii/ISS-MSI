@@ -1,0 +1,16 @@
+# Tested with Python 3.9, torch 1.13.1 (CUDA 11.6), numpy 1.26.4, h5py 3.14.0, scikit-image 0.24.0,
+# scikit-learn 1.6.1, pandas 2.3.3, PyYAML 6.0.3, opencv-python-headless 4.9.0, Pillow 11.3.0,
+# colour-science 0.4.4, matplotlib 3.9.4
+torch>=1.10
+numpy
+h5py
+scikit-image
+scikit-learn
+pandas
+pyyaml
+# data preparation
+opencv-python-headless
+pillow
+# visualisation
+colour-science
+matplotlib
