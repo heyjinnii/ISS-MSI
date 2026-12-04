@@ -228,4 +228,8 @@ We use the KAUST, CAVE and Beyond RGB datasets, the illuminant data of
 
 ## License
 
-To be determined.
+The code and the released checkpoints are licensed under the [MIT License](LICENSE).
+`iss/scheduler.py` is adapted from
+[pytorch-cosine-annealing-with-warmup](https://github.com/katsura-jp/pytorch-cosine-annealing-with-warmup)
+(MIT, Copyright (c) 2022 Naoki Katsura). The KAUST, CAVE and Beyond RGB datasets are subject
+to their own terms of use.
