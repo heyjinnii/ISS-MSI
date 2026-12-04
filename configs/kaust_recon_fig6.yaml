@@ -1,6 +1,6 @@
 # Reflectance-oriented variant used ONLY for the reflectance visualisation of Fig. 6.
 # U-Net style reflectance decoder with SFE skip connections, reconstruction-weighted loss.
-# Not the model of Tab. 1 (mean AE: KAUST 6.78 / CAVE 9.82).
+# Not the model of Tab. 1 (lower illumination accuracy, see README).
 # Released checkpoint: iss_recon_fig6.pth
 seed: 0
 model:

@@ -103,16 +103,22 @@ python tools/test.py --config configs/kaust_random_finetune.yaml --ckpt checkpoi
 and prints mean, standard deviation and quartiles (`tools/eval_stats.py` recomputes them from a CSV).
 Keep the default `--batch_size 50` (see notes).
 
-Mean / std of the angular error (degrees) reported in the paper:
+Mean angular error (degrees; std in parentheses) in the paper and with this code and the
+released checkpoints:
 
-| Dataset | Mean | Std |
+| Dataset | Paper | This repository |
 |---|---|---|
-| KAUST (Tab. 1) | 5.55 | 3.29 |
-| CAVE (Tab. 1) | 5.93 | 3.90 |
-| BeyondRGB Lab (Tab. 2) | 3.65 | 2.72 |
-| BeyondRGB Field (Tab. 2) | 5.97 | 3.90 |
-| KAUST random (Tab. S4) | 6.25 | - |
-| CAVE random (Tab. S4) | 6.52 | - |
+| KAUST (Tab. 1) | 5.55 (3.29) | 5.55 (3.29) |
+| CAVE (Tab. 1) | 5.93 (3.90) | 5.93 (3.90) |
+| BeyondRGB Lab (Tab. 2) | 3.65 (2.72) | 3.65 (2.72) |
+| BeyondRGB Field (Tab. 2) | 5.97 (3.90) | 5.97 (3.90) |
+| KAUST random mixtures (Tab. S4) | 6.25 | 6.21 |
+| CAVE random mixtures (Tab. S4) | 6.52 | 6.19 |
+
+The standard test sets reproduce the paper numbers image by image. The random-mixture test
+lists of Tab. S4 could not be recovered (see notes), so the released seeded lists give
+slightly different numbers. For BeyondRGB the table lists the sample standard deviation
+(`sample std` in the output).
 
 ## Training
 
@@ -178,7 +184,10 @@ These details are not all spelled out in the paper but are needed to reproduce t
   U-Net style decoder that also receives the intermediate SFE features through skip
   connections, and it was trained with the reconstruction-weighted loss above. It is provided
   for the reflectance visualisation only; its illumination accuracy is lower than that of the
-  main model (mean angular error 6.78 on KAUST, 9.82 on CAVE).
+  main model (mean angular error 6.17 on KAUST and 6.49 on CAVE with the standard test sets).
+  The released file is the final best checkpoint of the training run used for Fig. 6; the
+  figure itself was rendered from an intermediate checkpoint of that run, so regenerated
+  reflectance maps can differ slightly from the paper.
 - **Input size.** The network expects 256 x 256 inputs. Training images are random-scale
   crops resized to 256 x 256; validation and test images are resized to 256 x 256.
 

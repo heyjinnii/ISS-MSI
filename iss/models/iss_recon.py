@@ -5,7 +5,7 @@ Differences from the main ISS model (see README, "Fig. 6 model"):
     intermediate SFE features through skip connections (the main model decodes F_N only);
   * the SFE uses 3x3 stride-2 convolutions and the abundance embedding a 5x5 stride-4 conv;
   * it was trained with a reconstruction-weighted loss, (L1 + MSE) + 0.2 * AE.
-Its illumination accuracy is lower than the main model (KAUST 6.78 / CAVE 9.82 mean AE).
+Its illumination accuracy is lower than that of the main model (see README).
 """
 import torch
 import torch.nn as nn
