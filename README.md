@@ -75,10 +75,10 @@ The 16th sensor channel is not used (15 input channels). Split sizes: 1334 / 166
 (test: 121 Lab + 47 Field).
 
 Note: the official release provides raw mosaic MS images (`MIS.h5`, 1936 x 2584) and
-spectrometer measurements (`CRI.txt`). The 16-channel cubes and illuminant spectra used in
-the paper were produced from these with the dataset authors' MS processing pipeline, which
-is not part of this repository; a plain 4 x 4 rearrangement of the raw mosaic does not give
-identical cubes.
+spectrometer measurements (`CRI.txt`). Please prepare the 16-channel cubes and illuminant
+spectra from the official release in the format above. The processed cubes used in the paper
+(produced with the dataset authors' MS processing pipeline) are not distributed with this
+repository, so numbers obtained with your own preprocessing can differ from Tab. 2.
 
 ## Pretrained models
 
