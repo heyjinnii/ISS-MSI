@@ -138,11 +138,11 @@ class ISS(nn.Module):
         return illum_c / illum_c.max(dim=1, keepdim=True)[0]
 
     def forward(self, x, return_fmb_steps=False):
-        """x: [B, C, 256, 256], max-normalised MS image.
+        """x: [B, C, 256, 256], max-normalized MS image.
 
         Returns a dict with
-            illum        [B, illum_bands] estimated illuminant (max-normalised)
-            recon        [B, C, H, W]     reconstructed image I_hat (max-normalised)
+            illum        [B, illum_bands] estimated illuminant (max-normalized)
+            recon        [B, C, H, W]     reconstructed image I_hat (max-normalized)
             reflectance  [B, C, H, W]     reconstructed reflectance R_hat
             feature      [B, 128, H/4, W/4] refined spatial-spectral feature F_N
         """

@@ -5,7 +5,7 @@ image, averaged into 50 parameter slots; see Sec. 3.2):
     python tools/fit_gmm.py --config configs/kaust.yaml --data.kaust_root /path/to/KAUST
 
 Export the exact GMM parameters stored in a released checkpoint (to train from the same
-initialisation as the paper models):
+initialization as the paper models):
     python tools/fit_gmm.py --config configs/kaust.yaml --from_ckpt checkpoints/iss_kaust.pth
 
 The output path is ``model.gmm_params`` of the config unless --out is given.

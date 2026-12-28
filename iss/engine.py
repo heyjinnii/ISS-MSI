@@ -111,7 +111,7 @@ class Trainer:
 def run_test(model, loader, device, save_h5=None):
     """Evaluate a model; returns a DataFrame with per-image angular errors (degrees).
 
-    If ``save_h5`` is given, per-image outputs are written for visualisation
+    If ``save_h5`` is given, per-image outputs are written for visualization
     (input image, GT/estimated illuminant, reconstructed reflectance, GT reflectance if available).
     """
     from .losses import angular_error

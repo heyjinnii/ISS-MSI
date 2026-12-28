@@ -16,7 +16,7 @@ def read_list(path):
 
 
 def load_illuminants(path):
-    """Load an illuminant HDF5 file -> (ordered names, {name: float32 [bands]} normalised to max 1)."""
+    """Load an illuminant HDF5 file -> (ordered names, {name: float32 [bands]} normalized to max 1)."""
     with h5py.File(path, 'r') as f:
         names = list(f.keys())
         spectra = {}
@@ -48,7 +48,7 @@ def random_crop(cube):
 
 
 def relight(reflectance, illum):
-    """I = R * L (per band), max-normalised. reflectance [H, W, C], illum [C]."""
+    """I = R * L (per band), max-normalized. reflectance [H, W, C], illum [C]."""
     image = (reflectance * 255) * (illum * 255)
     return image / image.max()
 

@@ -31,7 +31,7 @@ def parse_args():
 
 
 def init_gmm(model, cfg, train_set, logger):
-    """Initialise the GMM of the SU block (EM fit on the training images) and freeze it."""
+    """Initialize the GMM of the SU block (EM fit on the training images) and freeze it."""
     path = cfg['model'].get('gmm_params')
     if path and os.path.exists(path):
         model.gmm.load_params(path)
@@ -64,7 +64,7 @@ def main():
     init_ckpt = cfg['train'].get('init_checkpoint')
     if init_ckpt:
         load_weights(model, init_ckpt)
-        logger.info('initialised all weights (incl. GMM) from %s', init_ckpt)
+        logger.info('initialized all weights (incl. GMM) from %s', init_ckpt)
     elif not args.resume:
         init_gmm(model, cfg, train_set, logger)
     model.gmm.freeze()

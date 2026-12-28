@@ -1,4 +1,4 @@
-"""Reflectance-oriented variant of ISS used ONLY for the reflectance visualisation (Fig. 6).
+"""Reflectance-oriented variant of ISS used ONLY for the reflectance visualization (Fig. 6).
 
 Differences from the main ISS model (see README, "Fig. 6 model"):
   * the reflectance decoder is a U-Net style decoder that also receives the two

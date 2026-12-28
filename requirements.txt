@@ -11,6 +11,6 @@ pyyaml
 # data preparation
 opencv-python-headless
 pillow
-# visualisation
+# visualization
 colour-science
 matplotlib

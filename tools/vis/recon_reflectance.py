@@ -1,7 +1,7 @@
-"""Visualise reconstructed surface reflectance (Fig. 6 style).
+"""Visualize reconstructed surface reflectance (Fig. 6 style).
 
 For each image: GT reflectance and reconstructed reflectance rendered to sRGB with the
-CIE 1931 2-degree colour matching functions, followed by the reconstructed reflectance at
+CIE 1931 2-degree color matching functions, followed by the reconstructed reflectance at
 450/500/550/600/650 nm.
 
     python tools/test.py --config configs/kaust_recon_fig6.yaml --ckpt checkpoints/iss_recon_fig6.pth \

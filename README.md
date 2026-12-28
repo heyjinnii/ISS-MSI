@@ -4,7 +4,7 @@ Official PyTorch implementation of
 
 > **Illumination Spectrum Estimation for Multispectral Images via Surface Reflectance Modeling and Spatial-Spectral Feature Generation**<br>
 > Hyejin Oh, Woo-Shik Kim, Sangyoon Lee, YungKyung Park, Je-Won Kang<br>
-> CVPR 2025
+> CVPR 2025 &nbsp;|&nbsp; [[Paper]](https://openaccess.thecvf.com/content/CVPR2025/html/Oh_Illumination_Spectrum_Estimation_for_Multispectral_Images_via_Surface_Reflectance_Modeling_CVPR_2025_paper.html)
 
 ISS estimates the illumination spectrum of a multispectral (MS) image. A spectral unmixing
 (SU) block models surface reflectance with a Gaussian mixture model (endmembers and abundance
@@ -19,7 +19,7 @@ illumination spectrum in an illumination-reflectance spectra separation (IRSS) f
 - [Pretrained models](#pretrained-models)
 - [Evaluation](#evaluation)
 - [Training](#training)
-- [Visualisation](#visualisation)
+- [Visualization](#visualization)
 - [Implementation notes](#implementation-notes)
 - [Repository layout](#repository-layout)
 - [Citation](#citation)
@@ -42,8 +42,10 @@ config files or overridden on the command line (`--data.kaust_root ...`).
 The illuminant spectra (59 CIE/ISO standard illuminants, 400-700 nm, 31 bands) and the
 train/val/test splits used in the paper are included in [`data/`](data/).
 
-1. Download the [KAUST multispectral reflectance dataset](https://repository.kaust.edu.sa/)
-   (Li et al., ICCV 2021). Put all `<scene>.h5` files in one directory and run
+1. Download the [KAUST spectral reflectance dataset](https://repository.kaust.edu.sa/handle/10754/670368)
+   (Li et al., ICCV 2021; `KAUST_SpectralReflectanceImages_h5.zip`, 409 scenes, 34 bands,
+   400-730 nm, of which the first 31 bands are used). Put all `<scene>.h5` files in one
+   directory and run
    ```bash
    python tools/prepare_kaust.py --src /path/to/KAUST_h5 --dst datasets/KAUST
    ```
@@ -68,7 +70,7 @@ WACV 2024) and use its official train / validation / test split. The data loader
 
 | File | Key | Content |
 |---|---|---|
-| `beyondRGB_{train,val,test}_image.hdf5` | `clb_<scene>_<illuminant>_NT` (Lab) or `outdoor_<id>_NT` (Field) | 16-channel MS image cube of the scene without colour chart (NT), float32 `[484, 646, 16]`, values clipped to `[0, 1023]` |
+| `beyondRGB_{train,val,test}_image.hdf5` | `clb_<scene>_<illuminant>_NT` (Lab) or `outdoor_<id>_NT` (Field) | 16-channel MS image cube of the scene without color chart (NT), float32 `[484, 646, 16]`, values clipped to `[0, 1023]` |
 | `beyondRGB_{train,val,test}_illum.hdf5` | image key + `_L` | measured illuminant spectrum, float32 `[36, 1]`, 380-730 nm in 10 nm steps |
 
 The 16th sensor channel is not used (15 input channels). Split sizes: 1334 / 166 / 168
@@ -87,9 +89,17 @@ repository, so numbers obtained with your own preprocessing can differ from Tab.
 | `iss_kaust.pth` | `configs/kaust.yaml` | KAUST | Tab. 1 (KAUST, CAVE) |
 | `iss_beyondrgb.pth` | `configs/beyondrgb.yaml` | BeyondRGB | Tab. 2, Tab. S1 |
 | `iss_kaust_random.pth` | `configs/kaust_random_finetune.yaml` | KAUST, mixed illuminants | Tab. S4 |
-| `iss_recon_fig6.pth` | `configs/kaust_recon_fig6.yaml` | KAUST | reflectance visualisation of Fig. 6 only (see notes) |
+| `iss_recon_fig6.pth` | `configs/kaust_recon_fig6.yaml` | KAUST | reflectance visualization of Fig. 6 only (see notes) |
 
-Download link: *to be added (GitHub Releases)*. Place the files in `checkpoints/`.
+Download the checkpoints from the [v1.0 release](https://github.com/heyjinnii/ISS-MSI/releases/tag/v1.0)
+and place them in `checkpoints/`.
+
+| File | SHA-256 |
+|---|---|
+| `iss_kaust.pth` | `41f4ac2def5335533a2971c5df99cf37264ce3f360b992f8ae2f72a7207e8a53` |
+| `iss_beyondrgb.pth` | `37baa1dce4afff2d129e7cc14eefcc71bd1177b5479c2a6446dcd67aa67968c3` |
+| `iss_kaust_random.pth` | `8163e50c7a4ab7461a3144bc5f0c16cc3aa97a9ce863b4cefd74a746989f37d8` |
+| `iss_recon_fig6.pth` | `16a6e878ffd427e54e81e175cda078a40c33a7df2f7d3288da3bdfe79977965d` |
 
 ## Evaluation
 
@@ -151,7 +161,7 @@ Checkpoints are written to `outputs/<config>/` (`best.pt`: lowest validation los
 `last.pt`: for `--resume`). The test sets are not used during training. Convert a training
 checkpoint to a release checkpoint with `tools/convert_checkpoint.py`.
 
-## Visualisation
+## Visualization
 
 ```bash
 # estimated vs. ground-truth illuminant spectra (Fig. 5 / Fig. S1 style)
@@ -189,7 +199,7 @@ These details are not all spelled out in the paper but are needed to reproduce t
   (`iss_recon`, [`iss/models/iss_recon.py`](iss/models/iss_recon.py)): its reflectance decoder is a
   U-Net style decoder that also receives the intermediate SFE features through skip
   connections, and it was trained with the reconstruction-weighted loss above. It is provided
-  for the reflectance visualisation only; its illumination accuracy is lower than that of the
+  for the reflectance visualization only; its illumination accuracy is lower than that of the
   main model (mean angular error 6.17 on KAUST and 6.49 on CAVE with the standard test sets).
   The released file is the final best checkpoint of the training run used for Fig. 6; the
   figure itself was rendered from an intermediate checkpoint of that run, so regenerated
@@ -206,7 +216,7 @@ data/illuminants/     illuminant spectra (colour-science)
 iss/models/           ISS network, GMM-based SU block, Fig. 6 variant
 iss/data/             KAUST / CAVE / BeyondRGB datasets
 iss/engine.py         training and evaluation loops
-tools/                train / test / data preparation / GMM fitting / statistics / visualisation
+tools/                train / test / data preparation / GMM fitting / statistics / visualization
 ```
 
 ## Citation
